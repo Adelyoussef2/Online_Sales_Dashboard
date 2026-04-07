@@ -133,9 +133,9 @@ with tab1:
 
     pivot_growth = pivot_growth.round(1)
 
-    styled_table=pivot_growth.style.applymap(
+    styled_table = pivot_growth.style.map(
         lambda x: 'color: green' if x > 0 else 'color: red'
-        ).format("{:.1f}%")
+    ).format("{:.1f}%")
 
     #Pivot Heatmap
     pivot1 = pivot.applymap(format_number)
