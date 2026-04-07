@@ -89,7 +89,7 @@ with tab1:
     st.subheader("Sales Trending")
     # Monthly Sales Trend
     monthly_sales = fdf.groupby(
-        pd.Grouper(key='invoicedate', freq='M')
+        pd.Grouper(key='invoicedate', freq='MS')
     )['total_sales'].sum().reset_index()
 
     fig1 = px.line(
