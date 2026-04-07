@@ -138,7 +138,7 @@ with tab1:
     ).format("{:.1f}%")
 
     #Pivot Heatmap
-    pivot1 = pivot.applymap(format_number)
+    pivot1 = pivot.apply(lambda col: col.map(format_number))
 
     fig2 = px.imshow(
         pivot,
